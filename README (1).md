@@ -1,17 +1,19 @@
 # Agentic AI Workshop
 
-## Day 1: LLM Basics & First API Call
+## Day 2: Prompting, Python Basics & Chat with Memory
 
-A Sweet Crumbs Home Bakery assistant built with the Groq API (`openai/gpt-oss-20b`).
+Sweet Crumbs Home Bakery assistant using the Groq API (`openai/gpt-oss-120b`).
 
 ### What it covers
-- Calling an LLM from Python
-- System prompt vs user prompt
-- Temperature and tokens
+- System prompt structure: ROLE / FACTS / RULES / FORMAT
+- Few-shot prompting
+- Dicts, JSON (`dumps` / `loads`), functions, decorators, try/except
+- AI returning JSON
+- Chatbot with memory (`history` list + `MAX_TURNS` trimming)
 
 ### Run it
-1. Open `Day1_First_API_Call.ipynb` in Google Colab.
-2. Get a free key at https://console.groq.com (API Keys).
-3. Run the cells in order and paste the key when asked.
+1. Open `Day2_Prompting_and_Chat_Memory.ipynb` in Google Colab.
+2. Add `GROQ_API_KEY` in Colab Secrets (or paste it when asked).
+3. Run cells in order.
 
 The API key is never stored in this repo.
